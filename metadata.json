@@ -1,0 +1,6 @@
+{
+  "name": "VisionVoice – Smart Document Reader",
+  "description": "AI-powered accessible smart document reader with camera scanning, Tesseract OCR, PDF extraction, multilingual text-to-speech, and full voice command control for visually impaired users.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
